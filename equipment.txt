@@ -1,0 +1,8 @@
+dumbelles	 Is Available: yes
+yoga equipment	 Is Available: yes
+zumba equipment	 Is Available: no
+dumbel	 Is Available: yes
+dumel	 Is Available: yes
+dumbel	 Is Available: yes
+mass	 Is Available: no
+dumbel	Is Available: yes

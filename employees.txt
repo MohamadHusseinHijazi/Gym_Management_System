@@ -1,0 +1,3 @@
+ali	cashier	123
+ali	cashier	123
+hassan	kkk	hassan
